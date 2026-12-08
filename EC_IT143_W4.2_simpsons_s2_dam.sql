@@ -1,0 +1,3 @@
+-- Q: How much has each card member spent in total?
+
+-- A: Let's group the card transactions by member and add up the amounts...

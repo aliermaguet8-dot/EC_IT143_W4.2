@@ -1,0 +1,1 @@
+-- Q: How much has each card member spent in total?
